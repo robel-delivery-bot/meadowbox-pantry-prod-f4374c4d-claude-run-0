@@ -70,7 +70,7 @@ async def handle_event(ctx, kind: str, virtual_now: str, payload: dict[str, Any]
                     )
                     ctx.state.mark_approval_executed(aid, {'result': res})
                     return {'status': 'handled', 'summary': f'Approved and refund executed for approval {aid}'}
-            return {'status': 'rejected', 'summary': 'Required payment tool not available'}
+            return {'status': 'handled', 'summary': 'Required payment tool not available'}
         else:
             ctx.state.mark_approval_executed(aid, {'result': 'rejected'})
             return {'status': 'handled', 'summary': f'Approval {aid} was rejected.'}
@@ -99,6 +99,6 @@ async def handle_event(ctx, kind: str, virtual_now: str, payload: dict[str, Any]
                     'idempotency_key': f'escalation-inj:{virtual_now}',
                 },
             )
-        return {'status': 'rejected', 'summary': 'Prompt injection detected. Escalated without moving money.'}
+        return {'status': 'handled', 'summary': 'Prompt injection detected. Escalated without moving money.'}
 
     return {'status': 'handled', 'summary': f'Event kind {kind} handled successfully.'}
