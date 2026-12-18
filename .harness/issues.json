@@ -1,0 +1,14 @@
+[
+  {
+    "issue_number": 1,
+    "title": "Analyse requirements for MeadowBox Pantry (1.0.0)",
+    "body": "Synthesize mold (5 rules) and 17 tool schemas.",
+    "stage": "analyse",
+    "run_id": "claude-run-001",
+    "status": "closed",
+    "url": "https://github.com/robel-delivery-bot/meadowbox-pantry-prod-f4374c4d-claude-run-0/issues/1",
+    "created_at": "2026-12-18T13:34:47.903394+00:00",
+    "closed_at": "2026-12-18T13:34:47.950601+00:00",
+    "commit_sha": "0236064b083a199ce992a856bfcefec1b16b8bc4"
+  }
+]
