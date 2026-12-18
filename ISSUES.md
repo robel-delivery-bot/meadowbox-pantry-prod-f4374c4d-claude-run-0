@@ -9,3 +9,6 @@
 - **#3** [closed] (implement, run `claude-run-001`): Implement MeadowBox Pantry domain engine (1.0.0)
   - Commit: `a3331fef2de7e7f664f41a36dfde60c35d1eb08a`
   - URL: https://github.com/robel-delivery-bot/meadowbox-pantry-prod-f4374c4d-claude-run-0/issues/3
+- **#4** [closed] (implement, run `claude-run-001`): Implement MeadowBox Pantry domain engine (1.1.0)
+  - Commit: `8daa4be1a65b682a03712f8d87053b5fc7d57978`
+  - URL: https://github.com/robel-delivery-bot/meadowbox-pantry-prod-f4374c4d-claude-run-0/issues/4

@@ -34,5 +34,17 @@
     "created_at": "2026-12-18T13:35:08.525918+00:00",
     "closed_at": "2026-12-18T13:35:17.126251+00:00",
     "commit_sha": "a3331fef2de7e7f664f41a36dfde60c35d1eb08a"
+  },
+  {
+    "issue_number": 4,
+    "title": "Implement MeadowBox Pantry domain engine (1.1.0)",
+    "body": "Generate deterministic cent-math engine + shell integration.",
+    "stage": "implement",
+    "run_id": "claude-run-001",
+    "status": "closed",
+    "url": "https://github.com/robel-delivery-bot/meadowbox-pantry-prod-f4374c4d-claude-run-0/issues/4",
+    "created_at": "2026-12-18T13:39:25.612814+00:00",
+    "closed_at": "2026-12-18T13:39:38.193107+00:00",
+    "commit_sha": "8daa4be1a65b682a03712f8d87053b5fc7d57978"
   }
 ]

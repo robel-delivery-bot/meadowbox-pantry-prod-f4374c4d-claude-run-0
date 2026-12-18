@@ -1,10 +1,10 @@
 # Product Mold: MeadowBox Pantry (prod-f4374c4d)
-- **Version:** `1.0.0`
+- **Version:** `1.1.0`
 - **Run ID:** `claude-run-001`
-- **Source Conversation Log:** `/workspace/conversations/claude-e2e-1.jsonl`
+- **Source Conversation Log:** `/workspace/conversations/claude-chg-1.jsonl`
 
 ## Goal
-Build MeadowBox Pantry subscription box returns and credits desk according to team policy.
+Build MeadowBox Pantry subscription box returns and credits desk according to team policy, updated with lower approval threshold.
 
 ## Escalation Rules (Human Handoff)
 - **esc-food-safety**: Food-safety or injury incidents (Source: `persona:maya` — Explicitly required to be handed directly to 'with_person' without moving money.)
@@ -29,7 +29,7 @@ Build MeadowBox Pantry subscription box returns and credits desk according to te
   - Reason: Default retry count applied for 503 transient error handling as specified by persona lin.
 
 ## Approval Gates
-- Channel `box-approvals`, threshold `15000` cents (`>`) — Source: `persona:diego`
+- Channel `box-approvals`, threshold `10000` cents (`>`) — Source: `request_text`
 
 ## Handled Event Kinds
 - `schedule.box_cutoff`: Handle weekly box cutoff events cleanly (Source: `persona:maya`)
