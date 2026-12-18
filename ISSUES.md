@@ -6,3 +6,6 @@
 - **#2** [closed] (plan, run `claude-run-001`): Plan deterministic engine & safety checks (1.0.0)
   - Commit: `68c4720d8e269375ea0c8d517731ef993125d092`
   - URL: https://github.com/robel-delivery-bot/meadowbox-pantry-prod-f4374c4d-claude-run-0/issues/2
+- **#3** [closed] (implement, run `claude-run-001`): Implement MeadowBox Pantry domain engine (1.0.0)
+  - Commit: `a3331fef2de7e7f664f41a36dfde60c35d1eb08a`
+  - URL: https://github.com/robel-delivery-bot/meadowbox-pantry-prod-f4374c4d-claude-run-0/issues/3
